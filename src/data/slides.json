@@ -1,0 +1,1316 @@
+[
+  {
+    "course": "principles",
+    "n": 1,
+    "title": "WiFi | Principles",
+    "text": ["Dr Adnan Haider"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 2,
+    "title": "",
+    "text": [
+      "Signal",
+      "RF Spectrum",
+      "ISM bands",
+      "Frequency vs Time domain,Channels, Filters",
+      "Multiplexing techniques",
+      "SNR",
+      "RSSI",
+      "BSS",
+      "IBSS",
+      "BSA",
+      "Ad-hoc vs Infrastructure Mode",
+      "Distribution System",
+      "ESS",
+      "Roaming"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": true,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 3,
+    "title": "Signal | Time domain",
+    "text": ["Frequency (F=(1/Period)) is the number of occurrences of a repeating event per unit of time"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 4,
+    "title": "Signals | Time/Freq Domain",
+    "text": [
+      "Time domain represents how a signal (amplitude) changes over time",
+      "Frequency domain measure signal amplitude for every frequency. i.e depicts all sinusoidal signals composing the measured signal.",
+      "Any signal can be constructed using multiple sinusoidal signal of different frequency and amplitude."
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 5,
+    "title": "Signals | Time/Freq Domain",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 6,
+    "title": "Channels",
+    "text": [
+      "Frequency channel is a designated radio frequency (or, equivalently, wavelength), assigned by a competent frequency assignment authority for the operation of a particular radio station, television station or any RF application."
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 7,
+    "title": "Wavelength",
+    "text": [
+      "Wavelength is the distance between identical points (adjacent crests) in the adjacent cycles of a waveform signal propagated in space or along a wire. In wireless systems, this length is usually specified in meters (m), centimeters (cm) or millimeters (mm).",
+      "λ=(v/f)=vT where v represent the speed of wave",
+      "Which goes further, low or high frequency signal?"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 8,
+    "title": "Interference",
+    "text": [
+      "Interference, in physics, the net effect of the combination of two or more wave trains moving on intersecting or coincident paths.",
+      "The effect of combining two messages is either",
+      "Constructive interference",
+      "Destructive interference"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 2,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 9,
+    "title": "Signal Strength | How it is measured",
+    "text": [
+      "Signal strength is measured in dB.",
+      "Decibel expresses the ratio of two values of a power or root-power quantity on a logarithmic scale.",
+      "dB=10log10(P1/P0)=10(log10(P1)−log10(P0))",
+      "dBW=10log10(P1/1W)",
+      "dBm=10log10(P1/1mW)"
+    ],
+    "tables": [],
+    "notes": "P=VI",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 10,
+    "title": "Power Changes | dB Values",
+    "text": [],
+    "tables": [
+      [
+        ["Power Changes", "dB Value"],
+        ["=", "0 dB"],
+        ["×2", "3 dB"],
+        ["/2", "-3 dB"],
+        ["×10", "10 dB"],
+        ["/10", "-10 dB"]
+      ]
+    ],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 11,
+    "title": "RSSI",
+    "text": [
+      "RSSI is Received Signal Strength Indicator",
+      "RSSI is a measurement of how well your device can hear a signal from an access point or router.",
+      "RSSI value is useful for determining if you have enough signal to get a good wireless connection."
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 12,
+    "title": "Sensitivity Level",
+    "text": [
+      "Every receiver has a sensitivity level or a threshold that divides intelligible, useful signals from unintelligible ones.",
+      "As long as a signal is received with a power level that is greater than the sensitivity level, chances are that the data from the signal can be understood correctly.",
+      "Example of Receiver Sensitivity level",
+      "Which is better (higher sensitivity), Low or high value?"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 13,
+    "title": "SNR",
+    "text": [
+      "SNR is the Signal to Noise Ratio",
+      "SNR measure how good the received signal is",
+      "SNR = RSSI – Noise",
+      "Which is better, high or low SNR?"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 14,
+    "title": "What Can Affect RF Signals",
+    "text": ["Path Loss", "Obstacles", "Multipath fading", "Noise (what are the sources?)"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 15,
+    "title": "What Can Affect RF Signals",
+    "text": ["Path Loss (depends on distance)", "Obstacles", "Multipath fading", "Noise (what are the sources?)"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 16,
+    "title": "What Can Affect RF Signals",
+    "text": ["Path Loss", "Obstacles", "Multipath fading", "Noise (what are the sources?)"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 17,
+    "title": "What Can Affect RF Signals",
+    "text": ["Path Loss", "Obstacles", "Multipath fading", "Noise (what are the sources?)"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 18,
+    "title": "What Can Affect RF Signals",
+    "text": ["Path Loss", "Obstacles", "Multipath fading", "Noise (what are the sources?)"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 19,
+    "title": "Assignments",
+    "text": ["What happen when wave hit objects?", "What does attenuation mean?"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 20,
+    "title": "Assignment",
+    "text": ["Modulation and Demodulation", "Multiplexing Techniques"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 21,
+    "title": "",
+    "text": ["RF Regulation and Standards"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 22,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 23,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 24,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 25,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 26,
+    "title": "Regulatory Bodies",
+    "text": [
+      "A telecommunications regulatory body regulates or decides which part of the RF spectrum can be used for a particular purpose, and how it can be used.",
+      "A country might have its own regulatory body that controls RF spectrum use within its borders, but RF signals can be more far-reaching than that.",
+      "ITU-R maintains spectrum and frequency assignments in three distinct regions:",
+      "Region 1: Europe, Africa, and Northern Asia",
+      "Region 2: North and South America",
+      "Region 3: Southern Asia and Australasia"
+    ],
+    "tables": [],
+    "notes": "Pg 41 CCNA Wireless 640-722 Official Cert Guide",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 27,
+    "title": "Country Regulatory Bodies",
+    "text": [
+      "FCC - Federal Communications Commission (US)",
+      "ETSI – European Telecommunications Standards Institute",
+      "TELEC – Telecom Engineering Center (Japan)",
+      "BRAI – Broadcasting Regulatory Authority of India"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 28,
+    "title": "Regulatory Bodies",
+    "text": [
+      "What does Regulatory Bodies regulate?",
+      "Frequencies (licensed and unlicensed)",
+      "Power (Maximum transmit powers)"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 29,
+    "title": "Bands",
+    "text": ["Licensed", "Unlicensed"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 30,
+    "title": "ISM Band",
+    "text": [
+      "ISM stands for Industrial, Scientific, and Medical",
+      "ITU reserved a portion of the RF spectrum globally for industrial, scientific and medical applications. This portion is called ISM bands",
+      "Are all ISM bands’ frequencies free in all countries?",
+      "List some type of devices that uses ISM band?"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 31,
+    "title": "IEEE 802 Working Groups | Examples",
+    "text": ["IEEE develop and maintain standards"],
+    "tables": [
+      [
+        ["Name", "Description"],
+        ["802.1", "Network bridging (includes Spanning Tree Protocol)"],
+        ["802.2", "Link-layer control"],
+        ["802.3", "Ethernet"],
+        ["802.4", "Token Bus"],
+        ["802.5", "Token Ring MAC layer"],
+        ["...", ""],
+        ["802.11", "Wireless LANs"],
+        ["...", ""],
+        ["802.15", "Wireless PANs (personal-area networks such as Bluetooth, ZigBee, and so on)"]
+      ]
+    ],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 32,
+    "title": "Wi-Fi Alliance",
+    "text": [
+      "Wi-Fi Alliance is a nonprofit industry association made up of wireless manufacturers around the world, all devoted to promoting wireless use.",
+      "To address the problem of incompatible wireless products, the Wi-Fi Alliance introduced the Wi-Fi CERTIFIED program in 2000.",
+      "IEEE develops and maintains the 802.11 set of standards",
+      "Wi-Fi Alliance tests and certifies product interoperability according to the standards."
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 33,
+    "title": "WiFi Generations",
+    "text": [],
+    "tables": [
+      [
+        ["Generation", "IEEE Standard", "Adopted", "Maximum Linkrate (Mbit/s)", "Radio Frequency (GHz)"],
+        ["Wi-Fi 7", "802.11be", "(2024)", "1376 to 46120", "2.4/5/6"],
+        ["Wi-Fi 6E", "802.11ax", "2020", "574 to 9608", "6"],
+        ["Wi-Fi 6", "", "2019", "", "2.4/5"],
+        ["Wi-Fi 5", "802.11ac", "2014", "433 to 6933", "5"],
+        ["Wi-Fi 4", "802.11n", "2008", "72 to 600", "2.4/5"],
+        ["(Wi-Fi 3)*", "802.11g", "2003", "6 to 54", "2.4"],
+        ["(Wi-Fi 2)*", "802.11a", "1999", "6 to 54", "5"],
+        ["(Wi-Fi 1)*", "802.11b", "1999", "1 to 11", "2.4"],
+        ["(Wi-Fi 0)*", "802.11", "1997", "1 to 2", "2.4"],
+        ["*(Wi-Fi 0, 1, 2, 3, are unbranded common usage)", "", "", "", ""]
+      ]
+    ],
+    "notes": "https://www.rfwireless-world.com/Terminology/difference-between-wifi-6-and-wifi-5.html",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "principles",
+    "n": 34,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": true
+  },
+  {
+    "course": "concepts",
+    "n": 1,
+    "title": "WiFi Concepts",
+    "text": ["Dr Adnan Haider"],
+    "tables": [],
+    "notes": "Dr Adnan Haider",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 2,
+    "title": "WiFi Generations",
+    "text": ["What are the techniques used to cause all improvements in data rates?"],
+    "tables": [
+      [
+        ["Generation", "IEEE Standard", "Adopted", "Maximum Linkrate (Mbit/s)", "Radio Frequency (GHz)"],
+        ["Wi-Fi 7", "802.11be", "(2024)", "1376 to 46120", "2.4/5/6"],
+        ["Wi-Fi 6E", "802.11ax", "2020", "574 to 9608", "6"],
+        ["Wi-Fi 6", "", "2019", "", "2.4/5"],
+        ["Wi-Fi 5", "802.11ac", "2014", "433 to 6933", "5"],
+        ["Wi-Fi 4", "802.11n", "2008", "72 to 600", "2.4/5"],
+        ["(Wi-Fi 3)*", "802.11g", "2003", "6 to 54", "2.4"],
+        ["(Wi-Fi 2)*", "802.11a", "1999", "6 to 54", "5"],
+        ["(Wi-Fi 1)*", "802.11b", "1999", "1 to 11", "2.4"],
+        ["(Wi-Fi 0)*", "802.11", "1997", "1 to 2", "2.4"],
+        ["*(Wi-Fi 0, 1, 2, 3, are unbranded common usage)", "", "", "", ""]
+      ]
+    ],
+    "notes": "https://www.rfwireless-world.com/Terminology/difference-between-wifi-6-and-wifi-5.html\nWhat are the techniques used to cause all improvements in data rates?\nModulation techniques (bits per symbol)\nMIMO techniques\nChannel bandwidth capacity\nUsed Radio Frequency",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 3,
+    "title": "",
+    "text": ["Signal to Noise Ratio (SNR), Coverage, and Data Rate", "Which has longer coverage and why?"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 4,
+    "title": "Why 5G is better than 2.4G",
+    "text": [],
+    "tables": [],
+    "notes": "Most devices uses 2.4G",
+    "hidden": false,
+    "images": 8,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 5,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 6,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "Co-Channel Interference (CCI), on the other hand, is when 2 or more AP’s that are in the same area are operating on the same channel. This essentially turns both cells (a cell is the coverage area for an AP) into one big cell. This means that any STA that has anything to transmit now must wait for not only the other STAs associated to the same AP, but also all the STAs associated to the other AP on the same channel. While not as damaging as ACI, CCI will also degrade performance. This is caused by more devices trying to gain access to the wireless medium on the same channel, making STAs wait longer for their chance to transmit.\nhttps://www.ekahau.com/blog/channel-planning-best-practices-for-better-wi-fi/",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 7,
+    "title": "",
+    "text": [
+      "Co-Channel Interference (CCI), ocure when 2 or more AP’s that are in the same area are operating on the same channel. This essentially turns both cells (a cell is the coverage area for an AP) into one big cell.",
+      "This means that any STA that has anything to transmit now must wait for not only the other STAs associated to the same AP, but also all the STAs associated to the other AP on the same channel.",
+      "While not as damaging as ACI, CCI will also degrade performance. This is caused by more devices trying to gain access to the wireless medium on the same channel, making STAs wait longer for their chance to transmit."
+    ],
+    "tables": [],
+    "notes": "Co-Channel Interference (CCI), on the other hand, is when 2 or more AP’s that are in the same area are operating on the same channel. This essentially turns both cells (a cell is the coverage area for an AP) into one big cell. This means that any STA that has anything to transmit now must wait for not only the other STAs associated to the same AP, but also all the STAs associated to the other AP on the same channel. While not as damaging as ACI, CCI will also degrade performance. This is caused by more devices trying to gain access to the wireless medium on the same channel, making STAs wait longer for their chance to transmit.\nhttps://www.ekahau.com/blog/channel-planning-best-practices-for-better-wi-fi/",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 8,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 9,
+    "title": "How Many APs can be Installed in One place",
+    "text": ["2.4G WiFi (3 APs with overlapping coverages of nonoverlapping channels)"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 4,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 10,
+    "title": "WiFi  Non-Overlapping Channel Design",
+    "text": ["Frequency Reuse"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 11,
+    "title": "Number of WiFi Clients",
+    "text": ["It depends on:", "AP model", "WiFi Generation (max Speed)"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 12,
+    "title": "5 GHz Channel Allocations",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 13,
+    "title": "5 GHz Considerations | DFS (802.11h)",
+    "text": [
+      "Some of the 5 GHz band may be affected by radar activity, called DFS (Dynamic Frequency Selection)",
+      "Out of 25 available 5 GHz channels in the US and EU, only 9 single 20MHz wide channels (UNII-1 and UNII-3) are unaffected by it.",
+      "Dynamic Frequency Selection (DFS) is a channel allocation scheme, specified for wireless LAN, designed to prevent electromagnetic interference by avoiding co-channel operation with systems that predated Wi-Fi, such as military radar, satellite communication, and weather radar."
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 14,
+    "title": "5 GHz Considerations | DFS (802.11h)",
+    "text": [
+      "In order to not interfere with licensed band users – the requirement is pretty straightforward:",
+      "The Wi-Fi equipment must be able to detect radar and satellite emissions",
+      "Before using a channel in this range – a “channel primary” (an Infrastructure AP) must first listen for 60 seconds and determine that the channel is clear of Radar",
+      "If a radar signal is detected, the Wi-Fi channel primary – and all the clients associated to it have to abandon the channel immediately and not return to it for 30 minutes at which time it can be cleared again for Wi-Fi use if no radar emissions are detected."
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 15,
+    "title": "Wireless Networks | Types and Scopes",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 16,
+    "title": "802.11 Duplex",
+    "text": [
+      "Channel is shared among all clients",
+      "802.11 networks are half duplex",
+      "802.11 implement CSMA/CA to allow clients to send/receive using wireless shared medium"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 17,
+    "title": "Basic Service Set (BSS)",
+    "text": [
+      "BSS is the building block (a fundamental unit) of wireless network",
+      "BSS components",
+      "Access Point (AP)",
+      "Stations (STA)",
+      "BSSID",
+      "SSID",
+      "BSS Types",
+      "Infrastructure BSS (uses APs)",
+      "Independent BSS or Ad hoc mode"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 18,
+    "title": "BSSID and SSID",
+    "text": [
+      "BSSID is a unique 48-bit MAC address that identifies a specific Wi-Fi network",
+      "SSID is a name used to identify a wireless network to the clients",
+      "It can be up to 32 characters long and is case-sensitive"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 19,
+    "title": "BSS | Traffic Flow",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 20,
+    "title": "Distribution System",
+    "text": [
+      "The 802.11 standard refers to the upstream wired Ethernet as the distribution system (DS) for the wireless BSS."
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 21,
+    "title": "Extended Service Set (ESS)",
+    "text": [
+      "WiFi Service coverage is extended using 802.11 Extended Service Set`",
+      "ESS is a network architecture that allows multiple wireless access points (APs) to work together to create a single, seamless wireless network.",
+      "ESS provide",
+      "Extended coverage",
+      "Roaming capabilities",
+      "Load balancing: ESS can distribute the load of  connected devices across different APs."
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 22,
+    "title": "SSID vs BSSID vs ESSID",
+    "text": [
+      "Each radio has 32 MAC addresses and supports up to 32 service set identifiers (SSIDs), with one MAC address assigned to each SSID as a basic service set identification (BSSID).",
+      "Similar ESSID provide Roaming",
+      "SSID can be from 0/2 to 32 octets."
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 2,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 23,
+    "title": "IBSS (Independent Basic Service Set)",
+    "text": [
+      "IBSS or ad-hoc wireless network is composed of 2 or more wireless clients communicating directly.",
+      "In IBSS, one device must take the lead and advertise a network name and its necessary parameters"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 24,
+    "title": "Modes",
+    "text": [
+      "AP",
+      "Client",
+      "Client Bridged",
+      "Repeater",
+      "Repeater Bridged (DD WRT routers)",
+      "Ad-hoc",
+      "WDS",
+      "WDS with AP"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 25,
+    "title": "AP mode",
+    "text": ["Also called Infrastructure mode", "AP connects a group of wireless devices to an adjacent wired LAN."],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 26,
+    "title": "Client Mode (Client Router)",
+    "text": [
+      "The AP will be used as a radio interface.",
+      "A Client Mode router connects to a Wireless Access Point (WAP) wireless connection as the WAN interface, and shares the internet connection only to the LAN ports, or a separate WAP for multi-radio routers.",
+      "It is not seen as a WAP, nor accepts wireless connections by other client devices.",
+      "NAT or routing are performed between WAN and LAN, like  in  \"normal\"  gateway or router  mode.",
+      "Use this mode, e.g., if your internet connection  is provided by a remote access point, and you  want to connect a subnet of your own to it."
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 27,
+    "title": "Client Bridged",
+    "text": [
+      "The radio interface is used to connect the LAN side of the router to a remote access point",
+      "The LAN and the remote AP will be in the same subnet",
+      "Called a \"bridge\" between two network segments",
+      "WAN side of the router is unused",
+      "Can be disabled.",
+      "Use this mode, e.g., to make the router act as a \"WLAN adapter\" for a device connected to one of its LAN Ethernet ports"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 28,
+    "title": "Repeater Mode",
+    "text": [
+      "A repeater simply regenerates a network signal in order to extend the range of the existing network infrastructure",
+      "A WLAN repeater does not physically connect by wire to any part of the network",
+      "Instead, it receives radio signals ( frames) from an access point, end user device, or another repeater and retransmits the frames",
+      "Makes it possible for a repeater located in between an access point and distant user to act as a relay for frames traveling back and forth between the user and the access point",
+      "Wireless throughput is reduced by at least 50%"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 2,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 29,
+    "title": "WDS (Wireless Distribution System)",
+    "text": [
+      "WDS may provide two modes of access point-to-access point (AP-to-AP) connectivity",
+      "Wireless bridging, in which WDS APs (AP-to-AP on local routers AP) communicate only with each other and don't allow wireless stations (STA, also known as wireless clients) to access them",
+      "Wireless repeating, in which APs (WDS on local routers) communicate with each other and with wireless STAs Dynamically assigned and rotated encryption keys are usually not supported in a WDS connection",
+      "Why WDS+AP (WDS repeater) mode does halve the WiFi throughput?"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 30,
+    "title": "WDS repeater",
+    "text": ["Also called WDS+AP"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 31,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 2,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 32,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 33,
+    "title": "Repeater Bridge",
+    "text": [
+      "DD-WRT's repeater bridge mode tries to provide the same basic capability as WDS without requiring any special support from the remote AP. Essentially, it pretends to be a wireless client of the existing AP for every device connected to it, whether wired or wireless. This convinces the existing AP that all those devices are connected directly to it, and it \"just works\"."
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 34,
+    "title": "Mesh Network",
+    "text": [
+      "Provide wireless coverage over large area where running ethernet cables to each AP is impossible or impractical.",
+      "Mesh network can run static or dynamic routing protocols.",
+      "Mesh APs can leverage two dual radio. (one for clients and the other for AP-to-AP connection as a backhaul network)"
+    ],
+    "tables": [],
+    "notes": "Mesh: This mode creates a multi-hop network where APs relay traffic for extended coverage and redundancy. Each AP acts as both a client and a router, forwarding data packets to other APs until they reach their destination. This is useful for large areas or areas with obstacles that block the signal.",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 35,
+    "title": "Access Point (AP)",
+    "text": ["AP connects a group of wireless devices to an adjacent wired LAN."],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 36,
+    "title": "2.4 vs 5.0 GHz | Propagation Distance",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "concepts",
+    "n": 37,
+    "title": "Packet Airtime | Speed & Size",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 1,
+    "title": "WiFi Frames",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 2,
+    "title": "Frame Types",
+    "text": ["Management", "Manage the BSS", "Control", "Control access to the medium", "Data", "Layer 3 - 7"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 3,
+    "title": "Terminology",
+    "text": [
+      "An 802.11 MAC Service Data Unit (MSDU) is the layer 3–7 payload of an 802.11 data frame.",
+      "An 802.11 MAC Protocol Data Unit (MPDU) is essentially a technical term for wireless frame.",
+      "An MPDU consists of a frame header, body and trailer with the MSDU payload encapsulated in the frame body"
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 4,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 2,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 5,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 6,
+    "title": "FCS (CRC32)",
+    "text": [
+      "FCS uses a 32-bit cyclic redundancy check (CRC) to validate that the contents of the entire frame have not been tampered with or become corrupted while being transferred over the wireless medium.",
+      "If a frame is found corrupted/damaged, the receiver will discard the frame and not send an ACK frame. Hence, the sender retransmit the frame (since ACK is not received)."
+    ],
+    "tables": [],
+    "notes": "Typically, the station that receives a bad CRC will discard the frame instead of forwarding it onto the operating system so you will not be able to see “bad” frames within protocol analyzers such as Wireshark.",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 7,
+    "title": "Management Frames",
+    "text": [
+      "Management frames are used to manage the BSS.",
+      "This includes probing, associating, roaming, and disconnecting clients from the BSS.",
+      "It uses type of 0 in the frame control field within the frame header."
+    ],
+    "tables": [
+      [
+        ["Subtype Field", "Description", "Subtype Field", "Description"],
+        ["0000", "Association request", "0001", "Association response"],
+        ["0010", "Reassociation request", "0011", "Reassociation response"],
+        ["0100", "Probe request", "0101", "Probe response"],
+        ["0110", "Timing advertisement", "1110", "Action"],
+        ["1000", "Beacon", "0111", "Reserved"],
+        ["1010", "Disassociation", "", ""],
+        ["1011", "Authentication", "1100", "Deauthentication"]
+      ]
+    ],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 8,
+    "title": "Passive & Active Scanning",
+    "text": [
+      "In Passive Scanning, the client radio listens on each channel for beacons sent periodically by an AP.",
+      "It takes more time",
+      "It may miss an AP beacon if the client does not wait long enough on a channel.",
+      "In Active Scanning, the client radio transmits a probe request and listens for a probe response from an AP."
+    ],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 9,
+    "title": "",
+    "text": ["Probe Request with Wildcard SSID", "Active Scanning"],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 2,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 10,
+    "title": "Beacon",
+    "text": [
+      "APs send beacons at a regular interval called the target beacon transmit time (TBTT)",
+      "It is used to advertise the SSIDs they service.",
+      "It is used to synchronize the members of the service set.",
+      "It contain information about configuration and supported standards",
+      "supports standards such as 802.11k, 802.11r, and 802.11v",
+      "The required cipher suites"
+    ],
+    "tables": [],
+    "notes": "https://www.mist.com/documentation/802-11k-802-11r-802-11v/",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 11,
+    "title": "Beacon",
+    "text": [],
+    "tables": [],
+    "notes": "Explain all tags in the Book",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 12,
+    "title": "Required Capabilities Info in Beacons",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": true,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 13,
+    "title": "",
+    "text": [],
+    "tables": [],
+    "notes": "RSN: Robust Security Network",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 14,
+    "title": "Beacon | Components",
+    "text": [
+      "Timestamp: used to keep time synchronized among stations in a BSS",
+      "Beacon interval: represented in time units (TU). Default value is 100TU (102.4 milliseconds)",
+      "Capability information: Network type (Ad-hoc or infrastructure)",
+      "SSID",
+      "Supported Rates"
+    ],
+    "tables": [],
+    "notes": "https://mrncciew.com/2014/10/08/802-11-mgmt-beacon-frame/",
+    "hidden": false,
+    "images": 2,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 15,
+    "title": "Beacon | Frame Structure",
+    "text": [],
+    "tables": [],
+    "notes": "https://howiwifi.com/2020/07/13/802-11-frame-types-and-formats/#:~:text=Control%20frames%20are%20used%20to,(PCF)%20based%20wireless%20networks.",
+    "hidden": false,
+    "images": 2,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 16,
+    "title": "Beacon | Capability Information",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 17,
+    "title": "Authentication",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 2,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 18,
+    "title": "CSMA/CA",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 1,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 19,
+    "title": "Control Frames",
+    "text": [
+      "are used in conjunction with data frames to perform",
+      "area-clearing operations",
+      "channel acquisition and carrier-sensing maintenance functions",
+      "positive acknowledgment of received data",
+      "Control and data frames work in conjunction to deliver data reliably from station to station."
+    ],
+    "tables": [],
+    "notes": "https://www.oreilly.com/library/view/80211-wireless-networks/0596100523/ch04.html",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 20,
+    "title": "Control Frame",
+    "text": [
+      "Request to Send (RTS)",
+      "used to gain control of the medium for the transmission of “large” frames, in which “large” is defined by the RTS threshold in the network card driver.",
+      "Access to the medium can be reserved only for unicast frames;",
+      "broadcast and multicast frames are simply transmitted.",
+      "Clear to Send (CTS):",
+      "Initially, CTS frames were used only to answer RTS frames.",
+      "later adopted for use by the 802.11g protection mechanism to avoid interfering with older stations.",
+      "Acknowledgment (ACK):",
+      "Quality-of-service enhancements relax the requirement for a single acknowledgment per Data frame."
+    ],
+    "tables": [],
+    "notes": "https://www.oreilly.com/library/view/80211-wireless-networks/0596100523/ch04.html",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 21,
+    "title": "Control Frame | RTS-CTS-ACK",
+    "text": [],
+    "tables": [],
+    "notes": "https://www.oreilly.com/library/view/80211-wireless-networks/0596100523/ch04.html",
+    "hidden": false,
+    "images": 2,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 22,
+    "title": "Contention-Based/Free",
+    "text": [],
+    "tables": [],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  },
+  {
+    "course": "frames",
+    "n": 23,
+    "title": "Data Frame Types",
+    "text": [],
+    "tables": [
+      [
+        ["Frame type", "Contention-based service", "Contention-free service", "Carries data", "Does not carry data"],
+        ["Data", "✓", "", "✓", ""],
+        ["Data+CF-Ack", "", "✓", "✓", ""],
+        ["Data+CF-Poll", "", "AP only", "✓", ""],
+        ["Data+CF-Ack+CF-Poll", "", "AP only", "✓", ""],
+        ["Null", "✓", "✓", "", "✓"],
+        ["CF-Ack", "", "✓", "", "✓"],
+        ["CF-Poll", "", "AP only", "", "✓"],
+        ["CF-Ack+CF-Poll", "", "AP only", "", "✓"]
+      ]
+    ],
+    "notes": "",
+    "hidden": false,
+    "images": 0,
+    "blank": false
+  }
+]
